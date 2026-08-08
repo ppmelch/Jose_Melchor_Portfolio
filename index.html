@@ -1,74 +1,20 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>José Melchor | Portfolio</title>
+    <meta name="description" content="José Armando Melchor Soto — Financial Engineering student building machine learning models and interactive data applications for finance.">
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="images/logo.png">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/base.css">
 </head>
-
 
 <body>
 
-
-<nav class="menu transparent">
-
-<a href="https://github.com/ppmelch" target="_blank">GitHub</a>
-
-
-<div class="submenu">
-    <a href="#">Projects</a>
-
-    <div class="submenu-items">
-
-        <div class="submenu-item">
-            <img src="images/portfolio.png" alt="Portfolio">
-            <a href="https://quant-port-opti.streamlit.app/" target="_self">Quant Portfolio Optimization</a>
-        </div>
-
-        <div class="submenu-item">
-            <img src="images/portfolio.png" alt="Portfolio">
-            <a href="/projects/credit_scoring.html" target="_blank">Credit Scoring Model</a>
-        </div>
-
-        <div class="submenu-item">
-            <img src="images/portfolio.png" alt="Portfolio">
-            <a href="/projects/trading_strategies.html" target="_blank">Advanced Trading Strategies</a>
-        </div>
-
-        <div class="submenu-item">
-            <img src="images/portfolio.png" alt="Portfolio">
-            <a href="/projects/crime_explorer.html" target="_blank">Mexico Crime Data Explorer</a>
-        </div>
-
-    </div>
-</div>
-
-
-
-<a href="index.html"  target="_self">Home</a>
-
-<a href="about.html"  target="_self">About</a>
-
-
-<div class="submenu contact-menu">
-    <a href="#">Contact</a>
-
-    <div class="submenu-items">
-        <div class="submenu-item">
-            <img src="images/Tel.png" alt="Phone">
-            <a href="tel:+523312990677">+52 33 1299 0677</a>
-        </div>
-    </div>
-</div>
-
-
-</nav>
-
-
+<div id="site-nav"></div>
 
 <!-- Sección principal -->
 
@@ -79,7 +25,7 @@
 <h2 class="hero-subtitle">Financial Engineer Student.</h2>
 
 <p class="hero-description">
-Financial Engineering student passionate about machine learning, web development, and data-driven financial solutions. 
+Financial Engineering student passionate about machine learning, web development, and data-driven financial solutions.
 I build models and interactive applications to analyze risk, trading strategies, and financial data.
 </p>
 
@@ -90,155 +36,97 @@ I build models and interactive applications to analyze risk, trading strategies,
     <div class="project-header">
       <h3>Quant Portfolio Optimization</h3>
       <p>
-        Dynamic portfolio optimization and backtesting platform using advanced strategies 
+        Dynamic portfolio optimization and backtesting platform using advanced strategies
         such as Minimum Variance, Maximum Sharpe, and Omega.
       </p>
     </div>
 
     <div class="project-preview">
-      <a href="https://quant-port-opti.streamlit.app/" target="_blank">
-
-        <img src="images/Quant_foto.png" class="project-img">
-
-        <div class="preview-overlay">
-          🚀 Open Live Demo
-        </div>
-
+      <a href="projects/quant_portfolio_optimization.html">
+        <img src="images/Quant_foto.png" alt="Quant Portfolio Optimization dashboard preview">
+        <div class="preview-overlay">View Project →</div>
       </a>
     </div>
 
     <div class="project-links">
-      <a href="https://quant-port-opti.streamlit.app/" target="_blank">Live Demo</a>
-      <a href="https://github.com/ppmelch/Quant_Porfolio_Optimization" target="_blank">GitHub</a>
+      <a href="projects/quant_portfolio_optimization.html">View Project</a>
+      <a href="https://quant-port-opti.streamlit.app/" target="_blank" rel="noopener">Live Demo ↗</a>
+      <a href="https://github.com/ppmelch/Quant_Porfolio_Optimization" target="_blank" rel="noopener">GitHub</a>
     </div>
 
   </div>
 
 
-<div class="project-card">
+  <div class="project-card">
 
-<div class="project-header">
-<h3>Credit Scoring Model</h3>
-<p>Machine learning model for predicting credit risk using financial data.</p>
-</div>
+    <div class="project-header">
+      <h3>Credit Scoring Model</h3>
+      <p>Machine learning model for predicting credit risk using financial data.</p>
+    </div>
 
-<div class="project-preview">
+    <div class="project-preview">
+      <div class="preview-placeholder">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"></rect><line x1="2" y1="10" x2="22" y2="10"></line><line x1="6" y1="15" x2="10.5" y2="15"></line></svg>
+        <span class="label">Credit Scoring Model</span>
+      </div>
+    </div>
 
-    <iframe 
-    src="https://ppmelch.github.io/Jose_Melchor_Portfolio/" 
-    class="project-frame">
-    </iframe>
+    <div class="project-links">
+      <a href="projects/credit_scoring.html">View Project</a>
+      <a href="https://github.com/ppmelch/Credit_Scoring_Model" target="_blank" rel="noopener">GitHub</a>
+    </div>
 
-</div>
-
-<div class="project-links">
-<a href="#" target="_blank">Live Demo</a>
-<a href="https://github.com/ppmelch/Credit_Scoring_Model" target="_blank">GitHub</a>
-</div>
-
-</div>
+  </div>
 
 
-<div class="project-card">
+  <div class="project-card">
 
-<div class="project-header">
-<h3>Advanced Trading Strategies</h3>
-<p>Machine learning model for optimizing trading strategies using historical market data.</p>
-</div>
+    <div class="project-header">
+      <h3>Advanced Trading Strategies</h3>
+      <p>Machine learning model for optimizing trading strategies using historical market data.</p>
+    </div>
 
-<div class="project-preview">
-<img src="images/test.png" alt="Advanced Trading Strategies">
-</div>
+    <div class="project-preview">
+      <div class="preview-placeholder">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 17 9 11 13 15 21 6"></polyline><polyline points="15 6 21 6 21 12"></polyline></svg>
+        <span class="label">Advanced Trading Strategies</span>
+      </div>
+    </div>
 
-<div class="project-links">
-<a href="#" target="_blank">Live Demo</a>
-<a href="https://github.com/ppmelch/003-Advanced-Trading-Strategies" target="_blank">GitHub</a>
-</div>
+    <div class="project-links">
+      <a href="projects/trading_strategies.html">View Project</a>
+      <a href="https://github.com/ppmelch/003-Advanced-Trading-Strategies" target="_blank" rel="noopener">GitHub</a>
+    </div>
 
-</div>
+  </div>
 
 
-<div class="project-card">
+  <div class="project-card">
 
-<div class="project-header">
-<h3>Mexico Crime Data Explorer</h3>
-<p>Interactive visualization tool for exploring crime data in Mexico.</p>
-</div>
+    <div class="project-header">
+      <h3>Mexico Crime Data Explorer</h3>
+      <p>Interactive visualization tool for exploring crime data in Mexico.</p>
+    </div>
 
-<div class="project-preview">
-<img src="images/test.png" alt="Mexico Crime Data Explorer">
-</div>
+    <div class="project-preview">
+      <div class="preview-placeholder">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s7-7.2 7-12.2a7 7 0 1 0-14 0c0 5 7 12.2 7 12.2z"></path><circle cx="12" cy="9.3" r="2.6"></circle></svg>
+        <span class="label">Mexico Crime Data Explorer</span>
+      </div>
+    </div>
 
-<div class="project-links">
-<a href="#" target="_blank">Live Demo</a>
-<a href="https://github.com/ppmelch/Mexico_Crime_Data_Explorer" target="_blank">GitHub</a>
-</div>
+    <div class="project-links">
+      <a href="projects/crime_explorer.html">View Project</a>
+      <a href="https://github.com/ppmelch/Mexico_Crime_Data_Explorer" target="_blank" rel="noopener">GitHub</a>
+    </div>
 
-</div>
+  </div>
 
 </section>
 
+</section>
 
-<footer class="footer">
-
-<div class="social-icons">
-
-<a href="https://github.com/ppmelch" target="_blank">
-<img src="images/github.png" alt="GitHub">
-</a>
-
-<a href="https://linkedin.com/in/ppmelch" target="_blank">
-<img src="images/LK.png" alt="LinkedIn">
-</a>
-
-<a href="https://x.com/ppmelch_" target="_blank">
-<img src="images/X.png" alt="X">
-</a>
-
-<a href="mailto:jose.melchor.soto@gmail.com">
-<img src="images/correo.png" alt="Email">
-</a>
-
-</div>
-
-<h5>© 2026 José Armando Melchor Soto. All rights reserved.</h5>
-
-</footer>
-
-<script>
-
-const menu = document.querySelector(".menu");
-
-window.addEventListener("scroll", () => {
-
-    if (window.scrollY > 10) {
-        menu.classList.remove("transparent");
-        menu.classList.add("scrolled");
-    } else {
-        menu.classList.remove("scrolled");
-        menu.classList.add("transparent");
-    }
-
-});
-
-</script>
-
-<script>
-
-const links = document.querySelectorAll(".menu a");
-const currentPage = window.location.pathname;
-
-links.forEach(link => {
-    if(link.getAttribute("href") === currentPage.split("/").pop()){
-        link.classList.add("active");
-    }
-});
-
-</script>
-
-
-
-
+<div id="site-footer"></div>
 
 <script src="js/menu.js"></script>
 
